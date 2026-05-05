@@ -1,0 +1,17 @@
+.project-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  transform: perspective(600px);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: rotateY(10deg) scale(1.05);
+}

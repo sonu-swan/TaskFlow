@@ -1,0 +1,126 @@
+/* Login Page */
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3f4f6;
+}
+
+.auth-box {
+  width: 320px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.auth-box h2 
+/* Background */
+.auth {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+/* Card */
+.auth h2 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Input fields */
+.auth input {
+  width: 280px;
+  padding: 12px 14px;
+  margin: 8px 0;
+
+  border: none;
+  border-radius: 10px;
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.auth input::placeholder {
+  color: #cbd5e1;
+}
+
+.auth input:focus {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.03);
+}
+
+/* Button */
+.auth button {
+  width: 280px;
+  padding: 12px;
+  margin-top: 12px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #3b82f6;
+  color: white;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth button:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
+
+/* Login/Register switch text */
+.auth p {
+  margin-top: 15px;
+  color: #93c5fd;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth p:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Glass effect card wrapper (optional enhancement) */
+.auth {
+  position: relative;
+}
+
+.auth::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 420px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+  z-index: -1;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .auth input,
+  .auth button {
+    width: 90%;
+  }
+
+  .auth::before {
+    width: 95%;
+  }
+}
